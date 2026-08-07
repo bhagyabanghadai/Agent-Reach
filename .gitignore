@@ -1,3 +1,4 @@
-```gitignore
+```
 # Excel files
+*.xlsx
 ```
